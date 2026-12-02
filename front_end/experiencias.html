@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiências — Pamarelli Hotel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="experiencias">
+
+    <header>
+        <a href="index.html" class="logo">PAMARELLI <span>HOTEL</span></a>
+
+        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="menu-principal">
+            <a href="index.html">Início</a>
+            <a href="quartos.html">Quartos</a>
+            <a href="experiencias.html" class="ativo">Experiências</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecalho-pagina">
+            <div class="secao-cabecalho">
+                <span class="subtitulo">Vivências do Hotel</span>
+                <h1>Spa, Gastronomia &amp; Arquitetura</h1>
+                <p>Explore os ambientes do Pamarelli Hotel e descubra experiências exclusivas preparadas para os nossos hóspedes.</p>
+            </div>
+
+            <div class="filtros-quartos" role="tablist" aria-label="Selecionar experiência">
+                <button type="button" class="exp-tab ativo" data-exp="spa">Spa &amp; Piscina</button>
+                <button type="button" class="exp-tab" data-exp="gastronomia">Alta Gastronomia</button>
+                <button type="button" class="exp-tab" data-exp="arquitetura">Galeria &amp; Lounge</button>
+            </div>
+        </section>
+
+        <section class="experiencia-destaque-secao">
+            <div class="experiencia-showcase" id="exp-showcase">
+                <div class="exp-imagem-wrap" id="exp-imagem-trigger" title="Clique para ampliar a imagem">
+                    <img id="exp-img" src="img/hotel-spa.jpg" alt="Piscina térmica e área de bem-estar do Pamarelli Hotel">
+                    <span class="dica-zoom">Ampliar fotografia</span>
+                </div>
+                <div class="exp-conteudo">
+                    <span class="etiqueta-editorial" id="exp-etiqueta">Bem-estar &amp; Equilíbrio</span>
+                    <h2 id="exp-titulo">Spa Botânico &amp; Piscina Térmica</h2>
+                    <p id="exp-texto">Um santuário de tranquilidade com piscina coberta aquecida, aromaterapia com óleos essenciais naturais e salas privativas de massagem terapêutica.</p>
+                    <ul id="exp-detalhes" class="lista-comodidades">
+                        <li>Funcionamento diário das 07h às 22h</li>
+                        <li>Acesso cortesia para hóspedes de todas as suítes</li>
+                        <li>Chás orgânicos e toalhas aquecidas disponíveis</li>
+                    </ul>
+                    <div class="inicio-acoes">
+                        <a href="reservas.html" class="botao">Reservar estadia</a>
+                        <a href="quartos.html" class="botao botao-secundario">Escolher suíte</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="galeria-editorial">
+            <div class="secao-cabecalho">
+                <span class="subtitulo">Galeria Real</span>
+                <h2>Ambientes do Pamarelli</h2>
+                <p>Clique em qualquer fotografia para visualizar em tela cheia.</p>
+            </div>
+
+            <div class="grade-galeria">
+                <figure class="item-galeria" data-caption="Hall de entrada com mobiliário em madeira maciça">
+                    <img src="img/hero-hotel.jpg" alt="Hall de entrada do hotel">
+                    <figcaption>Hall Principal</figcaption>
+                </figure>
+                <figure class="item-galeria" data-caption="Piscina térmica e área silenciosa do Spa">
+                    <img src="img/hotel-spa.jpg" alt="Spa e piscina coberta">
+                    <figcaption>Spa &amp; Piscina</figcaption>
+                </figure>
+                <figure class="item-galeria" data-caption="Salão de café da manhã e jantar à la carte">
+                    <img src="img/hotel-restaurante.jpg" alt="Restaurante do hotel">
+                    <figcaption>Restaurante Pamarelli</figcaption>
+                </figure>
+                <figure class="item-galeria" data-caption="Suíte com cama de dossel e vista para o jardim">
+                    <img src="img/quarto-master.jpg" alt="Suíte Master">
+                    <figcaption>Suíte Master</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox de imagem -->
+    <div id="lightbox" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="lightbox-caixa">
+            <button type="button" class="modal-fechar" id="lightbox-fechar" aria-label="Fechar imagem">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-legenda"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Pamarelli Hotel &mdash; Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

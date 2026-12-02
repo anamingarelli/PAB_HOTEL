@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quartos &amp; Suítes — Pamarelli Hotel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-page="quartos">
+
+    <header>
+        <a href="index.html" class="logo">PAMARELLI <span>HOTEL</span></a>
+
+        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="menu-principal">
+            <a href="index.html">Início</a>
+            <a href="quartos.html" class="ativo">Quartos</a>
+            <a href="experiencias.html">Experiências</a>
+            <a href="reservas.html">Reservas</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cabecalho-pagina">
+            <div class="secao-cabecalho">
+                <span class="subtitulo">Acomodações</span>
+                <h1>Nossos Quartos &amp; Suítes</h1>
+                <p>Filtre por datas, capacidade e categoria para encontrar o espaço ideal para sua hospedagem.</p>
+            </div>
+
+            <div class="painel-filtros-avancados">
+                <div class="filtro-campo">
+                    <label for="filtro-entrada">Check-in</label>
+                    <input type="date" id="filtro-entrada">
+                </div>
+                <div class="filtro-campo">
+                    <label for="filtro-saida">Check-out</label>
+                    <input type="date" id="filtro-saida">
+                </div>
+                <div class="filtro-campo">
+                    <label for="filtro-hospedes">Hóspedes</label>
+                    <select id="filtro-hospedes">
+                        <option value="0">Qualquer capacidade</option>
+                        <option value="1">1+ hóspede</option>
+                        <option value="2">2+ hóspedes</option>
+                        <option value="3">3+ hóspedes</option>
+                        <option value="4">4 hóspedes</option>
+                    </select>
+                </div>
+                <div class="filtro-campo">
+                    <label for="filtro-ordem">Ordenar por</label>
+                    <select id="filtro-ordem">
+                        <option value="numero">Número do quarto</option>
+                        <option value="menor-preco">Menor diária</option>
+                        <option value="maior-preco">Maior diária</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="filtros-quartos" role="tablist" aria-label="Filtrar quartos por categoria">
+                <button type="button" class="filtro-btn ativo" data-categoria="todos">Todos</button>
+                <button type="button" class="filtro-btn" data-categoria="Standard">Standard</button>
+                <button type="button" class="filtro-btn" data-categoria="Luxo">Luxo</button>
+                <button type="button" class="filtro-btn" data-categoria="Suíte">Suíte</button>
+                <button type="button" class="filtro-btn" data-categoria="Suíte Master">Suíte Master</button>
+            </div>
+        </section>
+
+        <section class="quartos-pagina">
+            <div id="resumo-busca-quartos" class="resumo-busca-quartos"></div>
+            <div id="lista-quartos">
+                <p class="estado-vazio">Carregando acomodações...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal interativo de detalhes do quarto -->
+    <div id="modal-quarto" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-quarto-titulo">
+        <div class="modal-caixa">
+            <button type="button" class="modal-fechar" id="modal-quarto-fechar" aria-label="Fechar detalhes">&times;</button>
+            <div class="modal-conteudo-grid">
+                <div class="modal-imagem-wrap">
+                    <img id="modal-quarto-img" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <span id="modal-quarto-categoria" class="etiqueta-editorial"></span>
+                    <h2 id="modal-quarto-titulo"></h2>
+                    <p id="modal-quarto-descricao" class="modal-descricao"></p>
+
+                    <ul id="modal-quarto-comodidades" class="lista-comodidades"></ul>
+
+                    <div class="modal-preco-box">
+                        <div>
+                            <span id="modal-quarto-capacidade"></span>
+                            <strong id="modal-quarto-diaria"></strong>
+                        </div>
+                        <span id="modal-quarto-status" class="disponibilidade-tag"></span>
+                    </div>
+
+                    <a id="modal-quarto-reservar" href="reservas.html" class="botao botao-bloco">
+                        Reservar este quarto
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Pamarelli Hotel &mdash; Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

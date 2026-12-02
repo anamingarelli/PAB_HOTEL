@@ -1,46 +1,132 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pamarelli Hotel</title>
+    <title>Pamarelli Hotel — Hospitalidade &amp; Elegância</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body data-page="inicio">
 
     <header>
-        <h1>PAMARELLI HOTEL</h1>
+        <a href="index.html" class="logo">PAMARELLI <span>HOTEL</span></a>
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#quartos">Quartos</a>
-            <a href="#reservas">Reservas</a>
+        <button type="button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav id="menu-principal">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="quartos.html">Quartos</a>
+            <a href="experiencias.html">Experiências</a>
+            <a href="reservas.html">Reservas</a>
         </nav>
     </header>
 
-    <section id="inicio" class="inicio">
-        <h2>Bem-vindo ao Pamarelli Hotel</h2>
-        <p>Conforto, elegância e uma experiência especial para você.</p>
-        <a href="#quartos" class="botao">Conheça nossos quartos</a>
-    </section>
+    <main>
+        <section class="inicio">
+            <div class="inicio-conteudo">
+                <div class="inicio-texto">
+                    <span class="subtitulo">Refúgio Hotel Pamarelli</span>
+                    <h1>Onde cada estadia se transforma em uma<em> experiência única.</em>.</h1>
+                    <p>Arquitetura elegante, ambientes acolhedores e uma hospitalidade que transforma cada momento em uma experiência especial.</p>
+                    <div class="inicio-acoes">
+                        <a href="quartos.html" class="botao">Explorar acomodações</a>
+                        <a href="experiencias.html" class="botao botao-secundario">Conhecer experiências</a>
+                    </div>
+                </div>
+                <div class="inicio-imagem">
+                    <img src="img/hero-hotel.jpg" alt="Recepção e galeria principal do Pamarelli Hotel">
+                </div>
+            </div>
 
-    <section id="quartos" class="quartos">
-        <h2>Nossos Quartos</h2>
-        <p>Escolha a opção ideal para sua estadia.</p>
+            <form id="form-busca-rapida" class="barra-busca-rapida" aria-label="Busca rápida de disponibilidade">
+                <div class="busca-campo">
+                    <label for="busca-entrada">Check-in</label>
+                    <input type="date" id="busca-entrada" required>
+                </div>
+                <div class="busca-campo">
+                    <label for="busca-saida">Check-out</label>
+                    <input type="date" id="busca-saida" required>
+                </div>
+                <div class="busca-campo">
+                    <label for="busca-hospedes">Hóspedes</label>
+                    <select id="busca-hospedes">
+                        <option value="1">1 hóspede</option>
+                        <option value="2" selected>2 hóspedes</option>
+                        <option value="3">3 hóspedes</option>
+                        <option value="4">4 hóspedes</option>
+                    </select>
+                </div>
+                <button type="submit" class="botao">Verificar disponibilidade</button>
+            </form>
+        </section>
 
-        <div id="lista-quartos"></div>
-    </section>
+        <section class="setores-destaque">
+            <div class="secao-cabecalho">
+                <span class="subtitulo">Curadoria Pamarelli</span>
+                <h2>Cada espaço, um convite à calma</h2>
+                <p>Navegue pelos setores do hotel e planeje sua estadia no seu ritmo.</p>
+            </div>
 
-    <section id="reservas" class="reservas">
-        <h2>Faça sua reserva</h2>
-        <p>Em breve, você poderá escolher suas datas e reservar seu quarto.</p>
-    </section>
+            <div class="grade-setores">
+                <a href="quartos.html" class="card-setor">
+                    <div class="card-setor-img">
+                        <img src="img/quarto-suite.jpg" alt="Suíte com cama de dossel e iluminação natural">
+                    </div>
+                    <div class="card-setor-body">
+                        <span class="etiqueta-editorial">Acomodações</span>
+                        <h3>Suítes &amp; Quartos</h3>
+                        <p>Da categoria Standard à Suíte Master, com roupas de cama em linho puro e conforto acústico.</p>
+                        <span class="link-editorial">Ver todos os quartos &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="experiencias.html" class="card-setor">
+                    <div class="card-setor-img">
+                        <img src="img/hotel-spa.jpg" alt="Piscina térmica e spa do hotel">
+                    </div>
+                    <div class="card-setor-body">
+                        <span class="etiqueta-editorial">Lazer &amp; Sabor</span>
+                        <h3>Spa &amp; Gastronomia</h3>
+                        <p>Piscina privativa, rituais botânicos de relaxamento e cozinha autoral servida ao longo do dia.</p>
+                        <span class="link-editorial">Descobrir experiências &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="reservas.html" class="card-setor">
+                    <div class="card-setor-img">
+                        <img src="img/hotel-restaurante.jpg" alt="Salão de restaurante iluminado do Pamarelli Hotel">
+                    </div>
+                    <div class="card-setor-body">
+                        <span class="etiqueta-editorial">Atendimento Direto</span>
+                        <h3>Reservas Online</h3>
+                        <p>Consulte datas em tempo real, calcule suas diárias instantaneamente e confirme sem burocracia.</p>
+                        <span class="link-editorial">Fazer minha reserva &rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="destaques-quartos-home">
+            <div class="secao-cabecalho">
+                <span class="subtitulo">Seleção em Destaque</span>
+                <h2>Acomodações favoritas</h2>
+                <p>Clique em qualquer suíte para ver detalhes ou seguir direto para a reserva.</p>
+            </div>
+            <div id="home-quartos-destaque" class="grade-quartos-home">
+                <p class="estado-vazio">Carregando destaques...</p>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2026 Pamarelli Hotel - Todos os direitos reservados.</p>
+        <p>&copy; 2026 Pamarelli Hotel &mdash; Todos os direitos reservados.</p>
     </footer>
 
     <script src="script.js"></script>
